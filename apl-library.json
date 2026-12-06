@@ -1,0 +1,20 @@
+{
+  "name": "django_pandas",
+  "package": "django-pandas",
+  "version": "1.0.0",
+  "title": "مكتبة django_pandas — مكتبة django_pandas للغة APL للغة APL",
+  "description": "مكتبة django_pandas للغة APL. كلمات عربية للغة APL تلف حزمة django_pandas.",
+  "entry": "django_pandas_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-pandas"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_pandas"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_pandas"
+}
