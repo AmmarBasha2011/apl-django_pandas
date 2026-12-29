@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة django_pandas للغة APL
 
 مكتبة django_pandas للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `django_pandas`.
